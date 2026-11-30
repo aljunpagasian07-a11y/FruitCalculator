@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Your personal shop data (keep private!)
+data.json
+data.json.tmp
+data.json.corrupt
+sales.csv
+
+# Build output (PyInstaller)
+build/
+dist/
+*.spec
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
