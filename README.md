@@ -96,4 +96,4 @@ The layout is designed like a phone app: one column, large touch-friendly button
 
 ## 📄 License
 
-MIT. See [LICENSE](LICENSE). Replace `Your Name` in the license file with your own name.
+MIT. See [LICENSE](LICENSE).
